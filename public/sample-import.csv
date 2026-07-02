@@ -1,0 +1,6 @@
+itemname,category,quantity,unitprice,unitmeasurement,description,suppliername,purchasedate,warehousename,expirydate,recordedby
+Surgical Gloves,OR/Ward/PACU Supplies,100,5.50,Box,Sterile latex gloves,Medical Supplies Inc,2026-01-15,Addis Ababa,2027-01-15,Admin
+Oxygen Tank,Emergency Items,50,150.00,Piece,Medical oxygen tank,Gas Supplies Ltd,2026-01-10,Cairo,2028-01-10,Admin
+Stethoscope,Medical Equipment,25,45.00,Piece,Digital stethoscope,Health Devices,2026-01-12,Dubai,2029-01-12,Admin
+Bandages,OR/Ward/PACU Supplies,500,2.00,Box,Sterile bandages,Medical Supplies Inc,2026-01-20,Addis Ababa,2027-06-20,Admin
+Syringes,Emergency Items,1000,0.50,Box,Disposable syringes,Health Devices,2026-01-18,Cairo,2027-12-18,Admin
